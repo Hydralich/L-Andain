@@ -1,0 +1,180 @@
+L’ANDAIN — BACKLOG D’ÉVOLUTION DU GUIDE DU VISITEUR
+Créé le : 17 décembre 2026
+Statut global : PLANIFICATION — aucune modification du site appliquée
+Version de référence à confirmer au démarrage des travaux (dernière version discutée : V9.10)
+
+OBJECTIF
+Centraliser les corrections, ajouts et évolutions souhaités pour le guide web du gîte L’Andain.
+Ce document est un plan de travail évolutif. Les fonctionnalités et contenus devront être validés
+avant implémentation. Conserver les versions FR, EN, NL et DE et les liens profonds existants.
+
+LÉGENDE
+[À FAIRE] non commencé · [À PRÉCISER] décision ou informations à rassembler
+[EN COURS] travail engagé · [VALIDÉ] prêt à déployer · [TERMINÉ] déployé et vérifié
+Priorités proposées : P1 correction / usage, P2 contenu et confort, P3 nouvelles fonctionnalités
+
+======================================================================
+ITÉRATION 1 — FIABILITÉ ET ERGONOMIE                  PRIORITÉ P1
+======================================================================
+
+[01] [À FAIRE] Vérifier tous les liens externes de « Découvrir ».
+     - Passer en revue chaque fiche et ses liens (sites officiels, réservations, etc.).
+     - Repérer les liens invalides, obsolètes ou menant à la mauvaise destination.
+     - Corriger les URL après vérification ; conserver la logique des liens Google Maps.
+     - Contrôle final dans les quatre langues, sur desktop et mobile.
+     Critère de validation : tous les liens testés ouvrent une page pertinente et fonctionnelle.
+
+[02] [À FAIRE] Corriger les zones de clic des flèches des galeries photo sur desktop.
+     - Symptôme observé : clic « précédent / suivant » décalé par rapport aux icônes de flèches.
+     - Vérifier positionnement, tailles des zones cliquables et superpositions éventuelles.
+     - Tester les carrousels d’1, 2 et plusieurs images sur différentes largeurs d’écran.
+     Critère de validation : un clic directement sur chaque flèche déclenche la bonne navigation.
+
+======================================================================
+ITÉRATION 2 — INFORMATIONS PRATIQUES DU LOGEMENT     PRIORITÉ P2
+======================================================================
+
+[03] [À PRÉCISER] Ajouter la procédure de nettoyage du poêle à pellets.
+     - Dépendance : réception de l’aspirateur dédié qui restera dans le gîte.
+     - Décrire les étapes réelles et sûres à partir du matériel et de la notice du poêle.
+     - Ajouter éventuellement des photos du matériel / points d’intervention.
+     - Ne pas anticiper des manipulations techniques avant validation des consignes.
+     Critère de validation : procédure brève, sûre, accessible et traduite dans les 4 langues.
+
+[04] [À PRÉCISER] Enrichir les consignes d’arrivée avec des photos.
+     - Identifier les étapes où une photo facilite réellement l’orientation.
+     - Préparer les clichés utiles : accès, stationnement, entrée, boîte à clés, etc.
+     - Vérifier l’affichage sur smartphone.
+     Critère de validation : le parcours d’arrivée autonome est facile à suivre.
+
+[05] [À PRÉCISER] Revoir la checklist « Avant de partir ».
+     - En priorité : consignes concernant les poubelles et le tri des déchets.
+     - Éliminer les répétitions et injonctions superflues ; conserver les actions nécessaires.
+     - Préserver le fonctionnement de la checklist interactive (cochage / sauvegarde).
+     Critère de validation : liste courte, exacte et identique dans les 4 langues.
+
+[06] [À PRÉCISER] Détailler l’utilisation de la PlayStation 4.
+     - Identifier les difficultés les plus fréquentes des visiteurs.
+     - Compléter les parcours nécessaires (profil du gîte, manettes, jeux, DVD, Netflix / Disney+).
+     - Prévoir des captures/photos uniquement si elles clarifient une étape.
+     Critère de validation : les fonctions proposées sont utilisables sans assistance.
+
+======================================================================
+ITÉRATION 3 — « DÉCOUVRIR » : BALADES ET VISITES     PRIORITÉ P2
+======================================================================
+
+[07] [À PRÉCISER] Repenser la rubrique des balades et randonnées.
+     - Ajouter de nouveaux itinéraires et rendre les suggestions plus personnelles.
+     - Définir un canevas cohérent : point de départ, durée, distance, difficulté,
+       contexte / coup de cœur, chiens admis ou non lorsque l’information est connue.
+     - Étudier l’intérêt de cartes, tracés, photos et conseils locaux.
+     - Ne pas perdre les anciennes fiches ni leurs URL profondes.
+     Critère de validation : suggestions plus incarnées, faciles à comparer et à utiliser.
+
+[08] [À PRÉCISER] Ajouter des sites à visiter.
+     - Première destination demandée : château de Freÿr.
+     - Effectuer des recherches pour proposer d’autres visites pertinentes autour du gîte.
+     - Vérifier informations pratiques, coordonnées, site officiel et photos autorisées.
+     - Respecter le modèle des fiches (texte, miniature, carrousel, 4 langues, liens Maps).
+     Critère de validation : chaque nouvelle fiche est complète et bien classée.
+
+======================================================================
+ITÉRATION 4 — AGENDA ET ACTUALITÉS LOCALES           PRIORITÉ P3
+======================================================================
+
+[09] [À PRÉCISER] Créer « Agenda des événements ».
+     - Rechercher les grands événements de 2027 dans la région du gîte.
+     - Définir les informations à afficher : nom, lieu, dates, courte description,
+       lien officiel et éventuel caractère récurrent.
+     - Vérifier les dates sur des sources officielles avant publication.
+     - Choisir le mode de maintenance d’un agenda susceptible de devenir obsolète.
+     Critère de validation : agenda fiable, lisible, actualisable et traduit dans les 4 langues.
+
+[10] [À PRÉCISER] Ajouter un bandeau d’accueil « Que se passe-t-il cette semaine ? ».
+     - Dépendance : [09] et choix d’un système de dates / publication.
+     - Afficher les événements concernés par la semaine en cours, si disponibles.
+     - Définir le comportement en l’absence d’événement (masquer le bandeau ou afficher un message).
+     - Veiller à ne pas ralentir la page d’accueil ni ajouter de contenu périmé.
+     Critère de validation : informations pertinentes à la date d’ouverture du site.
+
+======================================================================
+ORDRE DE TRAVAIL PROPOSÉ
+======================================================================
+1. V1 : fiabilité (liens externes + carrousels desktop) — [01] et [02]
+2. V2 : accueil, départ, PS4 — [04], [05] et [06]
+3. V3 : nettoyage du poêle, après réception de l’aspirateur — [03]
+4. V4 : balades personnalisées et nouvelles visites — [07] et [08]
+5. V5 : agenda 2027 puis bandeau « Cette semaine » — [09] et [10]
+
+Les numéros V1 à V5 désignent des lots de travail, PAS des numéros de version du site.
+
+======================================================================
+CHANTIER STRATÉGIQUE — SITE VITRINE ET RÉSERVATION DIRECTE
+HORIZON : MOYEN / LONG TERME — À CADRER, SANS IMPLÉMENTATION IMMÉDIATE
+======================================================================
+
+[11] [À PRÉCISER] Définir les objectifs et les parcours du futur site.
+     - Passer du guide adressé aux voyageurs déjà réservés à une vitrine publique
+       permettant de découvrir le gîte, consulter les disponibilités et réserver.
+     - Conserver un guide pratique distinct pour les voyageurs, sans exposer
+       publiquement les informations sensibles liées au séjour.
+     - Objectif commercial : augmenter la part des réservations directes et
+       diminuer la dépendance aux commissions Booking et Airbnb.
+
+[12] [À PRÉCISER] Choisir un nom de domaine et une architecture d'hébergement.
+     - Comparer la conservation de GitHub Pages et d'autres solutions selon les
+       besoins concrets, sans décider prématurément de changer de plateforme.
+     - Préparer HTTPS, URL canoniques, redirections et conservation des liens
+       profonds du guide actuel.
+
+[13] [À PRÉCISER] Intégrer le widget / moteur de réservation Elloha.
+     - Vérifier les possibilités techniques et commerciales d'Elloha.
+     - Tester disponibilités, tarifs, paiements et confirmations.
+     - Préserver la synchronisation avec Booking et Airbnb.
+     - Contrôler le parcours sur mobile et desktop.
+
+[14] [À PRÉCISER] Concevoir la vitrine et son contenu.
+     - Prévoir des pages orientées futurs voyageurs : accueil, logement,
+       galerie, région, accès, FAQ, contact et réservation.
+     - Réutiliser et enrichir photos et textes ; finaliser l'identité visuelle.
+     - Maintenir les quatre langues (FR, EN, NL, DE).
+
+[15] [À PRÉCISER] Construire la stratégie de référencement naturel (SEO).
+     - Rechercher les requêtes pertinentes autour de Sommière, Onhaye,
+       la vallée de la Molignée et Dinant.
+     - Structurer des URL indexables, titres, descriptions, données structurées,
+       sitemap, liens internes et pages de contenu local utiles.
+     - Optimiser images, performances et affichage mobile ; prévoir Google
+       Search Console et le suivi des conversions vers les réservations.
+
+[16] [À PRÉCISER] Vérifier le cadre légal et le traitement des données.
+     - Prévoir mentions, conditions de réservation, confidentialité, cookies
+       et règles de facturation pertinentes pour le statut du gîte.
+     - Examiner les données traitées par Elloha et les outils de mesure.
+
+[17] [À PRÉCISER] Déployer la transition par étapes.
+     A. Cadrage : objectifs, domaine, architecture, budget et Elloha.
+     B. Prototype de vitrine et parcours de réservation.
+     C. Référencement initial, tests multilingues et lancement.
+     D. Mesure des réservations directes et optimisation continue.
+     - Préserver l'accès au guide existant pendant la transition.
+     - Tenir compte des coûts du canal direct (Elloha, domaine, paiements,
+       maintenance et acquisition), et pas seulement des commissions évitées.
+
+DÉCISION ACTUELLE
+Ce chantier est ajouté à la planification, sans implémentation ni modification
+immédiate du site. Les choix techniques et commerciaux restent ouverts.
+
+CONVENTIONS POUR LES PROCHAINES MISES À JOUR
+- Ne pas modifier le site tant qu’une itération n’est pas validée.
+- Préparer des patchs ZIP contenant uniquement les fichiers ajoutés ou modifiés.
+- Conserver les fonctionnalités en place et les URL existantes.
+- Traduire toute modification de contenu en FR / EN / NL / DE.
+- Optimiser les nouvelles photos pour le web, sans étirement de proportions.
+- Vérifier les changements sur desktop ET smartphone et actualiser les versions de cache.
+- Mettre à jour ce backlog après chaque décision, test ou publication.
+
+HISTORIQUE
+2026-12-17 — Première consolidation des dix demandes. Aucune implémentation réalisée.
+
+2026-12-17 — Ajout du chantier stratégique site vitrine, domaine, réservation Elloha et SEO (points 11 à 17).
